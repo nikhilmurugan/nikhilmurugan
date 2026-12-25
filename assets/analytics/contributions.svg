@@ -45,7 +45,7 @@
     <text x="39" y="144" fill="#38BDF8"
           font-size="28" font-weight="700"
           font-family="Arial,sans-serif">
-          62
+          63
     </text>
     
     <rect x="165" y="78" width="133" height="82"
@@ -62,7 +62,7 @@
     <text x="182" y="144" fill="#34D399"
           font-size="28" font-weight="700"
           font-family="Arial,sans-serif">
-          0
+          1
     </text>
     
     <rect x="308" y="78" width="133" height="82"
@@ -96,7 +96,7 @@
     <text x="468" y="144" fill="#E879F9"
           font-size="28" font-weight="700"
           font-family="Arial,sans-serif">
-          12
+          13
     </text>
     
 </svg>
